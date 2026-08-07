@@ -8,7 +8,7 @@ My main areas of interest include frontend architecture, UI/UX engineering, perf
   <img height="400" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjkyZ2dxbXZ1bmxiMjZodGZzeXd4enppd3NsemtnemhkODZtaXo3OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NKEt9elQ5cR68/giphy.gif"  />
 </div>
 
-<h1 align="center">Hi 👋, I'm SuNÑNy_r</h1>
+<h1 align="center">Hi 👋, I'm SuNÑNyR</h1>
 <h3 align="center">i m 23 and am web dev and a gamer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=2suunnny&label=Profile%20views&color=0e75b6&style=flat" alt="2suunnny" /> </p>
